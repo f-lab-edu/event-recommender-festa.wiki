@@ -9,3 +9,5 @@
 <br>
 
 ## 화면구성도
+
+![사용자화면구성도 (1)](https://user-images.githubusercontent.com/58355531/93668916-f5a83200-faca-11ea-87ac-e72e55daffa5.png)
