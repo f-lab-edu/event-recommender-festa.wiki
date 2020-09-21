@@ -3,8 +3,21 @@
 
 <br>
 
-## ProtoType
-&nbsp;&nbsp;&nbsp; Kakao Oven 을 이용한 프로토타입 : [화면 디자인 바로가기](https://ovenapp.io/view/TbzPHsN5Vo0pmflAnMaamPW0nklduTSo/ 'Kakao Oven')
+## View
+
+### ProtoType
+
+백엔드 로직에 집중하기 위해 화면은 프로토타입으로 디자인했습니다.
+
+- **Kakao Oven** 을 이용한 프로토타입 : [화면 디자인 바로가기](https://ovenapp.io/view/TbzPHsN5Vo0pmflAnMaamPW0nklduTSo/ 'Kakao Oven')
+
+- 화면설계 이미지 : [WIKI 화면설계](https://github.com/f-lab-edu/event-recommender-festa/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84)
+
+<br>
+<br>
+
+## Usecase
+&nbsp;&nbsp;&nbsp; [usecase 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/Usecase)
 
 <br>
 <br>
