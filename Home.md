@@ -24,3 +24,11 @@
 <br>
 <br>
 
+## 이슈해결 Posting
+
+프로젝트를 진행하면서 부딪힌 이슈와 그에 따른 문제해결방식을 정리한 테크블로그 입니다. 
+
+&nbsp;&nbsp;&nbsp; [테크블로그 주소 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0Posts)
+
+<br>
+<br>
