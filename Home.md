@@ -24,6 +24,15 @@
 <br>
 <br>
 
+<br>
+<br>
+
+## DB ERD
+&nbsp;&nbsp;&nbsp; [DB ERD 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/DB-ERD-%EA%B5%AC%EC%A1%B0)
+
+<br>
+<br>
+
 ## 이슈해결 Posting
 
 프로젝트를 진행하면서 부딪힌 이슈와 그에 따른 문제해결방식을 정리한 테크블로그 입니다. 
