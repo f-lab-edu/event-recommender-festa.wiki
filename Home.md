@@ -24,9 +24,6 @@
 <br>
 <br>
 
-<br>
-<br>
-
 ## DB ERD
 &nbsp;&nbsp;&nbsp; [DB ERD 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/DB-ERD-%EA%B5%AC%EC%A1%B0)
 
