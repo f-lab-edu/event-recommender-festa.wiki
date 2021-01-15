@@ -32,7 +32,8 @@
 
 ## 상세 API 스펙 바로가기
 
-&nbsp;&nbsp;&nbsp; [MemberAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI) : 회원관리, 로그인에 관한 API
+- [MemberAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-01.MemberAPI) : 회원관리, 로그인에 관한 API     
+- [EventAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI): 이벤트 관리에 관한 API
 
 <br>
 <br>
