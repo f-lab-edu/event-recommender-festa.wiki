@@ -30,6 +30,13 @@
 <br>
 <br>
 
+## 상세 API 스펙 바로가기
+
+&nbsp;&nbsp;&nbsp; [MemberAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI) : 회원관리, 로그인에 관한 API
+
+<br>
+<br>
+
 ## 이슈해결 Posting
 
 프로젝트를 진행하면서 부딪힌 이슈와 그에 따른 문제해결방식을 정리한 테크블로그 입니다. 
