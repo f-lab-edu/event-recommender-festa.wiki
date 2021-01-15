@@ -1,5 +1,13 @@
 Member 에 대한 상세 스펙 설명서 입니다.
 
+**바로가기**
+
+[1.회원가입 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5)     
+[2.회원 로그인 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI#%ED%9A%8C%EC%9B%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B8%B0%EB%8A%A5)     
+[3.회원 로그아웃 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI#%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83-%EA%B8%B0%EB%8A%A5)       
+[4.탈퇴한 사용자 아이디 체크](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI#%ED%83%88%ED%87%B4%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B2%B4%ED%81%AC)      
+[5.회원정보 조회 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/MemberAPI#%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5)     
+
 <br>
 
 ## 회원가입 기능
