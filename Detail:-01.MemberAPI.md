@@ -168,7 +168,7 @@ http://localhost:8080/
 ### URL 
 
 ```
-GET /members/{userId}
+GET /members/{userNo}
 http://localhost:8080/
 ```
 
@@ -182,4 +182,80 @@ http://localhost:8080/
 <br>
 <br>
 <br>
+
+## :paperclip: 회원정보 수정 기능
+
+회원의 정보를 수정할 수 있는 기능으로 `PUT` 요청을 받아 수행합니다.    
+`MemberInfo` 객체를 받으며 객체 내 `isUserModifyInfo` 의 값이 `true` 인 경우에만      
+회원의 정보를 담은 테이블, 이벤트 참여자의 정보를 담은 테이블을 모두 업데이트 합니다.    
+
+만약 `false` 라면 회원정보 테이블만 업데이트를 수행합니다.  
+
+실행되기 전 `@CheckLoginStatus` 에 의해 `USER` 로 로그인 된 상태인지를 확인하며   
+로그인 한 상태가 아니라면 `(userNo) is not Authorized` 메시지를 출력하며 실행되지 않습니다.    
+
+<br>
+
+### URL 
+
+```
+PUT /members/{userNo}
+http://localhost:8080/
+```
+
+<br>
+
+### Request Parameters
+
+```json
+{ 
+  "userNo":4,
+  "eventNo":5,
+  "userName":"제인",
+  "phoneNo":"01033334444",
+  "cityName":"서울시",
+  "districtName":"서초구",
+  "streetCode":"1",
+  "streetName":"반포로",
+  "detail":"고속터미널역 지하2층",
+  "isDeleted":"false",
+  "isUserModifyInfo":"false"
+ }
+```
+
+<br>
+
+### 테이블 별 업데이트 되는 parameters
+
+- **회원테이블 members**
+  + userName
+  + phoneNo
+
+<br>
+
+- **회원 주소 테이블 members_address**
+  + cityname
+  + districtName
+  + streetCode
+  + streetName
+
+<br>
+
+- **참여자 테이블 participants**
+  + cityName
+  + districtName
+  + streetCode
+  + streetName
+  + detail
+
+<br>
+
+### Result 
+
+성공시 200 Status code(OK) 를 출력합니다      
+
+<br>
+<br>
+<br>
+
 
