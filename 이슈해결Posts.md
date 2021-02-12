@@ -12,8 +12,8 @@
 
 <br>
 
-### AOP를 활용한 로그인 확인여부 중복코드 리팩토링 과정(작성중!)
-<https://jane096.github.io/project/aop-refactoring/>
+### Redis 캐싱을 적용하여 목록 조회 시 DB의 부하를 줄여보자(작성중!)
+<https://jane096.github.io/project/redis-caching/>
 
 <br>
 <br>
