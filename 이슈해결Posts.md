@@ -12,8 +12,10 @@
 
 <br>
 
-### Redis 캐싱을 적용하여 목록 조회 시 DB의 부하를 줄여보자(작성중!)
-<https://jane096.github.io/project/redis-caching/>
+### Redis Cache 기능을 활용한 성능개선 이야기 part 1, part 2
+<https://jane096.github.io/project/redis-caching/>      
+
+<https://jane096.github.io/project/redis-caching-part2/>
 
 <br>
 <br>
