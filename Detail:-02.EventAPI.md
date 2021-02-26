@@ -2,14 +2,14 @@ festa 어플리케이션의 이벤트 로직에 관한 API 상세스펙 설명�
 
 **바로가기**
 
-[1.이벤트 목록 조회 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5)     
-[2.이벤트 접수 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%91%EC%88%98-%EA%B8%B0%EB%8A%A5)     
-[3.이벤트 취소 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B7%A8%EC%86%8C-%EA%B8%B0%EB%8A%A5)       
-[4.이벤트 상세보기](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)      
-[5.주최자 이벤트 등록 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%93%B1%EB%A1%9D-%EA%B8%B0%EB%8A%A5)     
-[6.주최자 이벤트 참여자 목록 조회 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5)      
-[7.주최자 이벤트 수정 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5)      
-[8.주최자 이벤트 삭제 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail%3A-02.EventAPI/_edit#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5)     
+[1.이벤트 목록 조회 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5)     
+[2.이벤트 접수 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%91%EC%88%98-%EA%B8%B0%EB%8A%A5)     
+[3.이벤트 취소 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B7%A8%EC%86%8C-%EA%B8%B0%EB%8A%A5)       
+[4.이벤트 상세보기](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)      
+[5.주최자 이벤트 등록 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%93%B1%EB%A1%9D-%EA%B8%B0%EB%8A%A5)     
+[6.주최자 이벤트 참여자 목록 조회 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C-%EA%B8%B0%EB%8A%A5)      
+[7.주최자 이벤트 수정 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%88%98%EC%A0%95-%EA%B8%B0%EB%8A%A5)      
+[8.주최자 이벤트 삭제 기능](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI#paperclip-%EC%A3%BC%EC%B5%9C%EC%9E%90-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%82%AD%EC%A0%9C-%EA%B8%B0%EB%8A%A5)     
 
 <br>
 
