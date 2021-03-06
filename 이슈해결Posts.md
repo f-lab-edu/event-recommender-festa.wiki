@@ -18,6 +18,10 @@
 <https://jane096.github.io/project/redis-caching-part2/>
 
 <br>
+
+### Jenkins를 이용해 지속적인 통합(CI)을 적용해보자
+<https://jane096.github.io/project/why-jenkins-ci/>  
+
 <br>
 <br>
 
