@@ -23,6 +23,12 @@
 <https://jane096.github.io/project/why-jenkins-ci/>  
 
 <br>
+
+### 부하 분산을 위해 MySQL을 Master/Slave 로 이중화를 구성해 본 이야기
+
+<https://jane096.github.io/project/mysql-master-slave-replication/>   
+
+<br>
 <br>
 
 ## Written by YoOoN
