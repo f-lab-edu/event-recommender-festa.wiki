@@ -1,6 +1,6 @@
 ## PR 규칙
 
-- 신규개발 건은 `develop` 을 base로 `feature/#이슈번호` 의 브랜치명으로 생성 후 작업합니다.
+- 신규개발 건은 `develop` 을 base로 `feature/#이슈번호` 의 브랜치명으로 생성해 작업 후 PR을 날립니다.
 - 현재 개발 진행 중이라면 `In Progress` 라벨을 달고, 코드리뷰가 필요한 경우 `Asking for Review` 라벨을 답니다. 리뷰 후 리팩토링이 필요하다면 추가로 `refactoring` 라벨을 달아 진행합니다.
 - 모든 PR은 반드시 지정한 리뷰어에게 코드리뷰를 받아야만 합니다. 
 - 리뷰어 중 1명 이상의 `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
