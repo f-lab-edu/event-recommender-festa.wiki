@@ -12,6 +12,12 @@
 
 <br>
 
+### AOP를 활용한 중복코드 리팩토링
+
+<https://jane096.github.io/project/aop-refactoring/>   
+
+<br>
+
 ### Redis Cache 기능을 활용한 성능개선 이야기 part 1, part 2
 <https://jane096.github.io/project/redis-caching/>      
 
@@ -26,7 +32,13 @@
 
 ### 부하 분산을 위해 MySQL을 Master/Slave 로 이중화를 구성해 본 이야기
 
-<https://jane096.github.io/project/mysql-master-slave-replication/>   
+<https://jane096.github.io/project/mysql-master-slave-replication/>      
+
+<br>
+
+### 실행계획을 분석해서 SQL 성능튜닝을 해보자(feat.MySQL)
+
+<https://jane096.github.io/project/refactoring-sql/>   
 
 <br>
 <br>
