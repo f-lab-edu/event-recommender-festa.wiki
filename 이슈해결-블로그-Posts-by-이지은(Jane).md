@@ -1,6 +1,18 @@
+### nGrinder를 이용한 api 성능테스트 후기 
+
+<https://jane096.github.io/project/ngrinder-performance-test/>   
+
+<br>
+
 ### 실행계획을 분석해서 SQL 성능튜닝을 해보자(feat.MySQL)
 
 <https://jane096.github.io/project/refactoring-sql/>   
+
+<br>
+
+### 부하 분산을 위해 MySQL을 Master/Slave 로 이중화를 구성해 본 이야기
+
+<https://jane096.github.io/project/mysql-master-slave-replication/>      
 
 <br>
 
@@ -31,11 +43,5 @@
 
 ### Jenkins를 이용해 지속적인 통합(CI)을 적용해보자
 <https://jane096.github.io/project/why-jenkins-ci/>  
-
-<br>
-
-### 부하 분산을 위해 MySQL을 Master/Slave 로 이중화를 구성해 본 이야기
-
-<https://jane096.github.io/project/mysql-master-slave-replication/>      
 
 <br>
