@@ -16,18 +16,15 @@
 - 화면설계 이미지 : [WIKI 화면설계](https://github.com/f-lab-edu/event-recommender-festa/wiki/%ED%99%94%EB%A9%B4%EC%84%A4%EA%B3%84)
 
 <br>
-<br>
 
 ## Usecase
 &nbsp;&nbsp;&nbsp; [usecase 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/Usecase)
 
 <br>
-<br>
 
 ## DB ERD
 &nbsp;&nbsp;&nbsp; [DB ERD 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/DB-ERD-%EA%B5%AC%EC%A1%B0)
 
-<br>
 <br>
 
 ## PR 규칙
@@ -39,7 +36,6 @@
 - `commit` 을 할 때마다 Jenkins CI가 자동으로 실행되며 단위테스트, 통합테스트에 모두 통과되어야 Merge pull request가 가능합니다.
 
 <br>
-<br>
 
 ## 상세 API 스펙 바로가기
 
@@ -47,19 +43,17 @@
 - [EventAPI](https://github.com/f-lab-edu/event-recommender-festa/wiki/Detail:-02.EventAPI): 이벤트 관리에 관한 API
 
 <br>
-<br>
 
 ## 이슈해결 Posting
 
 프로젝트를 진행하면서 부딪힌 이슈와 그에 따른 문제해결방식을 정리한 테크블로그 입니다. 
 
-&nbsp;&nbsp;&nbsp; [테크블로그 주소 바로가기](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0Posts)
+- [이슈해결을 정리한 테크블로그 Posts by 이지은(Jane)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%9D%B4%EC%A7%80%EC%9D%80(Jane))
+- [이슈해결을 정리한 테크블로그 Posts by 최윤정(Yo0oN)](https://github.com/f-lab-edu/event-recommender-festa/wiki/%EC%9D%B4%EC%8A%88%ED%95%B4%EA%B2%B0-%EB%B8%94%EB%A1%9C%EA%B7%B8-Posts-by-%EC%B5%9C%EC%9C%A4%EC%A0%95(Yo0oN))
 
-<br>
 <br>
 
 ## Jenkins 주소
 바로가기 : <http://34.64.219.27:8081/>
 
 <br>
-<br
