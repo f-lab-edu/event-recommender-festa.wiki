@@ -1,6 +1,6 @@
-### nGrinder를 이용한 api 성능테스트 후기 
+### nGrinder 성능테스트 결과를 통한 로그인 성능개선 과정을 알아보자 
 
-<https://jane096.github.io/project/ngrinder-performance-test/>   
+<https://jane096.github.io/project/ngrinder-login-refactoring/>   
 
 <br>
 
@@ -45,3 +45,10 @@
 <https://jane096.github.io/project/why-jenkins-ci/>  
 
 <br>
+
+### nGrinder를 이용한 api 성능테스트 후기 
+
+<https://jane096.github.io/project/ngrinder-performance-test/>   
+
+<br>
+
