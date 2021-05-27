@@ -53,7 +53,10 @@
 
 <br>
 
-## Jenkins 주소
-바로가기 : <http://34.64.107.105:8081/>
+## Jenkins 주소    
+Jane096's Jenkins : <http://34.64.107.105:8081/>    
+Yo0oN's Jenkins : <http://34.64.123.150:8082/>
+
+
 
 <br>
